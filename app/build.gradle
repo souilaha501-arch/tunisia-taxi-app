@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace "com.tunisiataxi.app"
-    compileSdk 23
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.tunisiataxi.app"
         minSdk 24
-        targetSdk 23
+        targetSdk 35
         versionCode 1
         versionName "1.0"
     }
